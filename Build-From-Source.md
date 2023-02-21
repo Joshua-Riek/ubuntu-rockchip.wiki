@@ -18,7 +18,7 @@ debootstrap flex libssl-dev bc rsync kmod cpio xz-utils fakeroot parted \
 udev dosfstools uuid-runtime git-lfs python3 python-is-python3
 ```
 
-## Build Ubuntu Image
+## Build an Image
 
 Clone the repository and enter the directory:
 
