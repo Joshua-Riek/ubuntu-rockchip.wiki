@@ -1,4 +1,4 @@
-## Build Requirements
+## Requirements
 
 If using a Ubuntu 20.04 host machine, install the below packages:
 
@@ -18,7 +18,7 @@ debootstrap flex libssl-dev bc rsync kmod cpio xz-utils fakeroot parted \
 udev dosfstools uuid-runtime git-lfs python3 python-is-python3
 ```
 
-## Start a Build
+## Building
 
 Clone the repository and enter the directory:
 
