@@ -1,4 +1,5 @@
-## How to Install and Configure OBS Studio 
+This guide shows how to install and configure OBS Studio.
+
 1. Add the below content to the file `/etc/apt/preferences.d/rockchip-multimedia-ppu`.
 ```
 Package: *
