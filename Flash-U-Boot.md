@@ -11,6 +11,6 @@ sudo dd if=/usr/share/orangepi/rkspi_loader.img of=/dev/mtdblock0
 ### Flash SATA Bootloader to SPI
 
 ```
-sudo dd if=/usr/share/orangepi/rkspi_loader.img of=/dev/mtdblock0
+sudo dd if=/usr/share/orangepi/rkspi_loader_sata.img of=/dev/mtdblock0
 echo "fdt_overlays=rk3588-ssd-sata.dtbo" | sudo tee /boot/firmware/overlays.txt
 ```
