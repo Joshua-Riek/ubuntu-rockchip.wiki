@@ -1,16 +1,5 @@
-1. Add the below content to the file `/etc/apt/preferences.d/rockchip-multimedia-ppu`
+1. Install packages
 ```
-Package: *
-Pin: release o=LP-PPA-liujianfeng1994-rockchip-multimedia
-Pin-Priority: 10
-
-Package: kodi*
-Pin: release o=LP-PPA-liujianfeng1994-rockchip-multimedia
-Pin-Priority: 1001
-```
-2. Add ppa and install packages
-```
-sudo add-apt-repository -y ppa:liujianfeng1994/rockchip-multimedia
 sudo apt-get update
 sudo apt-get install -y kodi
 ```
