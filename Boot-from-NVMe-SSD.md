@@ -1,6 +1,10 @@
 Booting directly from a USB or NVMe SSD requires flashing U-Boot to the SPI. 
 
-This can be done by opening a terminal and entering the below command:
-```
-sudo dd if=/usr/share/orangepi/rkspi_loader.img of=/dev/mtdblock0 conv=notrunc
-```
+### Preparation
+1. Download the latest release for your device from [here](https://github.com/Joshua-Riek/ubuntu-orange-pi5). 
+2. Flash it to a microSD card with a tool like [Balena Ether](https://www.balena.io/etcher).
+3. Install the NVMe drive.
+
+### Update the SPI firmware
+1. Boot with the microSD card.
+2. Flash the SPI bootloader by running `sudo dd if=/usr/lib/u-boot-orangepi-rk3588/rkspi_loader.img of=/dev/mtdblock0 conv=notrunc`.
