@@ -7,4 +7,7 @@ Booting directly from a USB or NVMe SSD requires flashing U-Boot to the SPI.
 
 ### Update the SPI firmware
 1. Boot with the microSD card.
-2. Flash the SPI bootloader by running `sudo dd if=/usr/lib/u-boot-orangepi-rk3588/rkspi_loader.img of=/dev/mtdblock0 conv=notrunc`.
+2. Flash the SPI bootloader by running the below command.
+```
+sudo dd if=/usr/lib/u-boot-orangepi-rk3588/rkspi_loader.img of=/dev/mtdblock0 conv=notrunc
+```
