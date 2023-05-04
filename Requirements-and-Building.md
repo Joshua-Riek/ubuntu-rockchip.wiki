@@ -1,5 +1,3 @@
-## Requirements
-
 To to set up the build environment, please use a Ubuntu 22.04 machine, then install the below packages:
 
 ```
@@ -9,7 +7,6 @@ debootstrap flex libssl-dev bc rsync kmod cpio xz-utils fakeroot parted \
 udev dosfstools uuid-runtime git-lfs device-tree-compiler python2 python3 \
 python-is-python3 fdisk
 ```
-
 
 To checkout the source and build:
 
