@@ -10,7 +10,6 @@ udev dosfstools uuid-runtime git-lfs device-tree-compiler python2 python3 \
 python-is-python3 fdisk
 ```
 
-## Building
 
 To checkout the source and build:
 
