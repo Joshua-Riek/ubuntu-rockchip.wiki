@@ -1,7 +1,7 @@
 
 
 
-## Boot from SD Card, USB, NVMe, or SATA SSD
+## Boot from USB, NVMe, or SATA SSD
 Booting directly from a USB, NVMe or SATA SSD requires flashing U-Boot to the SPI.
 
 For a **NVMe** SSD, please use the below comand:
