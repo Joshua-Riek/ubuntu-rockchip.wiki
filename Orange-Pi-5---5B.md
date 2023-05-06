@@ -1,0 +1,1 @@
+Boot from [SD Card, USB, NVMe or SATA SSD](https://github.com/Joshua-Riek/ubuntu-orange-pi5/wiki/Flash-Bootloader-to-SPI)
