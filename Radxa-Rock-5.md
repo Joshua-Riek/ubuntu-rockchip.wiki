@@ -1,1 +1,15 @@
-WIP
+
+## Boot from USB, NVMe, or SATA SSD
+
+Booting directly from a USB, NVMe or SATA SSD requires flashing U-Boot to the SPI.
+
+For a **NVMe** SSD, please use the below comand:
+```
+sudo dd if=/lib/u-boot-radxa-rk3588/rkspi_loader.img of=/dev/mtdblock0 conv=notrunc
+```
+
+For a **SATA** SSD, please use the below comands:
+```
+sudo dd if=/lib/u-boot-radxa-rk3588/rkspi_loader_sata.img of=/dev/mtdblock0 conv=notrunc 
+sudo sed -i 's/overlays=/overlays=sata/g' /boot/firmware/ubuntuEnv.txt
+```
