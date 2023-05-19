@@ -11,7 +11,7 @@ sudo dd if=/lib/u-boot-orangepi-rk3588/rkspi_loader.img of=/dev/mtdblock0 conv=n
 For a **SATA** SSD, please use the below comands:
 ```
 sudo dd if=/lib/u-boot-orangepi-rk3588/rkspi_loader_sata.img of=/dev/mtdblock0 conv=notrunc 
-sudo sed -i 's/overlays=/overlays=ssd-sata/g' /boot/firmware/ubuntuEnv.txt
+sudo sed -i 's/overlays=/overlays=sata/g' /boot/firmware/ubuntuEnv.txt
 ```
 
 ## PCIe WiFi 6.0 Module (AP6275P)
