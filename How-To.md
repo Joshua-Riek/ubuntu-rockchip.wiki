@@ -10,3 +10,14 @@ bootargs=root=UUID=175a64cf-c4ed-40af-8219-664e04c64c19 rootfstype=ext4 rootwait
 ```
 3. Save the changes and exit the editor. Press `ctrl+s` to save the file, then press `ctrl+x` to exit.
 4. Reboot your device to apply the changes.
+
+## Gstreamer Video Playback
+
+Gstreamer player can be used to play various forms of media; here is a simple example of video playback:
+
+```bash
+gst-play-1.0 --videosink=xvimagesink --audiosink=alsasink BigBuckBunny4k60fps.mp4
+```
+
+For more information about Gstreamer, please see the official user guide from the BSP [here](https://github.com/axlrose/rkdocs/blob/main/Linux/Multimedia/Rockchip_User_Guide_Linux_Gstreamer_EN.pdf).
+
