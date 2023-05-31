@@ -1,4 +1,3 @@
-
 ## Install the bootloader to the SPI NOR flash
 
 Booting directly from a USB, NVMe, or SATA SSD requires installing U-Boot to the SPI.
@@ -9,6 +8,7 @@ Booting directly from a USB, NVMe, or SATA SSD requires installing U-Boot to the
 sudo dd if=/lib/u-boot-radxa-rk3588/rkspi_loader.img of=/dev/mtdblock0 conv=notrunc
 sync
 ```
+
 ## Install Ubuntu onto your NVMe SSD from Linux
 
 1. Boot from SD Card or eMMC module on the Rock 5B with NVMe SSD attached.
