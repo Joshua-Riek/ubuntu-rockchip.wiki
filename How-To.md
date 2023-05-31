@@ -2,7 +2,7 @@
 ## Configure Kernel cmdline
 1. Open the `ubuntuEnv.txt` file: Usually in the `/boot/firmware/` directory. You can use a text editor like nano to open the file.
 ```
-sudo nano /boot/extlinux/extlinux.conf
+sudo nano /boot/firmware/ubuntuEnv.txt
 ```
 2. Add or modify the `bootargs=` line to include your desired parameters. It usually looks like this:
 ```
