@@ -33,7 +33,7 @@ sudo sed -i 's/overlays=/overlays=sata /g' /boot/firmware/ubuntuEnv.txt
 
 4. Reboot.
 
-## Install Ubuntu onto your NVMe SSD from Linux
+## Install Ubuntu onto your NVMe from Linux
 
 1. Boot from an SD Card with your NVMe SSD attached.
 2. Download the latest Orange Pi 5 image from GitHub.
