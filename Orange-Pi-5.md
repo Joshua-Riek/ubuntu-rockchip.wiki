@@ -71,18 +71,6 @@ xz -dc ubuntu-22.04.2-preinstalled-desktop-arm64-orangepi5b.img.xz | sudo dd of=
 sync
 ```
 
-## PCIe WiFi 6.0 Module (AP6275P)
-
-This guide shows how to enable the official Orange Pi5 PCIe WiFi 6.0 module (AP6275P).
-
-1. Install the WiFi module into the M.2 slot.
-2. Boot from an SD Card with the latest os version.
-3. Enable the device tree overlay.
-
-```
-sudo sed -i 's/overlays=/overlays=wifi-ap6275p /g' /boot/firmware/ubuntuEnv.txt
-```
-
 4. Reboot.
 
 ## Known issues
