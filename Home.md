@@ -5,6 +5,7 @@
 
 ### Devices
 * [Indiedroid Nova](https://github.com/Joshua-Riek/ubuntu-orange-pi5/wiki/Indiedroid-Nova)
+* [NanoPC T6](https://github.com/Joshua-Riek/ubuntu-orange-pi5/wiki/NanoPC-T6)
 * [NanoPi R6C](https://github.com/Joshua-Riek/ubuntu-orange-pi5/wiki/NanoPi-R6C)
 * [NanoPi R6S](https://github.com/Joshua-Riek/ubuntu-orange-pi5/wiki/NanoPi-R6S)
 * [Orange Pi 5](https://github.com/Joshua-Riek/ubuntu-orange-pi5/wiki/Orange-Pi-5)
