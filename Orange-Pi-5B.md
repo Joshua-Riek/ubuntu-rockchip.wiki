@@ -20,3 +20,4 @@ sync
 ## Known issues
 
 - The onboard microphone does not work.
+- Using the HDMI and USB-C display port simultaneously can lead to strange and unexpected behavior.
