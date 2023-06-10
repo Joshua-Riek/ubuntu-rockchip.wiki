@@ -11,8 +11,6 @@ sudo dd if=/lib/u-boot-orangepi-rk3588/rkspi_loader.img of=/dev/mtdblock0 conv=n
 sync
 ```
 
-3. Reboot.
-
 ## Install the SATA bootloader to the SPI NOR flash
 
 Booting directly from a SATA SSD requires flashing a diffrent U-Boot version to the SPI.
@@ -30,8 +28,6 @@ sync
 ```
 sudo sed -i 's/overlays=/overlays=sata /g' /boot/firmware/ubuntuEnv.txt
 ```
-
-4. Reboot.
 
 ## Install Ubuntu onto your NVMe from Linux
 
