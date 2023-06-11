@@ -1,4 +1,4 @@
-## Configure Kernel Command Line
+## Modify the Kernel Command Line
 
 1. Open the `ubuntuEnv.txt` file: Usually in the `/boot/firmware/` directory. You can use a text editor like nano to open the file.
 ```
