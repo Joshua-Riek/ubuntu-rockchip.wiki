@@ -21,5 +21,4 @@ sync
 
 ## Known Issues
 - The USB-C display port does not work
-- The device tree on this device is an absolute mess
  
