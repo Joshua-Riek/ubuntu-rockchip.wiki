@@ -3,7 +3,7 @@
 * [Configure Kernel Command Line](https://github.com/Joshua-Riek/ubuntu-rockchip/wiki/Configure-Kernel-Command-Line)
 * [Device Tree Overlays](https://github.com/Joshua-Riek/ubuntu-rockchip/wiki/Device-Tree-Overlays)
 
-### Devices
+### Boards
 * [Indiedroid Nova](https://github.com/Joshua-Riek/ubuntu-orange-pi5/wiki/Indiedroid-Nova)
 * [NanoPC T6](https://github.com/Joshua-Riek/ubuntu-orange-pi5/wiki/NanoPC-T6)
 * [NanoPi R6C](https://github.com/Joshua-Riek/ubuntu-orange-pi5/wiki/NanoPi-R6C)
