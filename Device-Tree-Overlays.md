@@ -1,3 +1,5 @@
+## Specify Device Tree Overlays
+
 1. Open the `ubuntuEnv.txt` file: Usually in the `/boot/firmware/` directory. You can use a text editor like nano to open the file.
 ```
 sudo nano /boot/firmware/ubuntuEnv.txt
