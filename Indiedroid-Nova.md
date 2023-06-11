@@ -19,6 +19,6 @@ xz -dc ubuntu-22.04.2-preinstalled-desktop-arm64-indiedroid-nova.img.xz | sudo d
 sync
 ```
 
-### Known Issues
+## Known Issues
 - The USB-C display port does not work
  
