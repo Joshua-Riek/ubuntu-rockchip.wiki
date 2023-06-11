@@ -1,5 +1,5 @@
 
-### Install Ubuntu onto your eMMC from Linux
+## Install Ubuntu onto your eMMC from Linux
 
 1. Insert an eMMC module.
 2. Boot from an SD Card.
