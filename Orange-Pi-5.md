@@ -48,6 +48,13 @@ nvme0n1     259:0    0 119.2G  0 disk
 xz -dc ubuntu-22.04.2-preinstalled-desktop-arm64-orangepi5.img.xz | sudo dd of=/dev/nvme0n1 bs=4k
 sync
 ```
+## PCIe WiFi 6.0 module (AP6275P)
+
+1. Enable the device tree overlay.
+
+```
+sudo sed -i 's/overlays=/overlays=ap6275p /g' /boot/firmware/ubuntuEnv.txt
+```
 
 ## Known issues
 
