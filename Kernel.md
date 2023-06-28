@@ -1,5 +1,6 @@
 ## Install Required Packages
 
+Please install the below packages before compiling the kernel.
 ```bash
 sudo apt-get install -y build-essential gcc-aarch64-linux-gnu bison \
 qemu-user-static qemu-system-arm qemu-efi u-boot-tools binfmt-support \
