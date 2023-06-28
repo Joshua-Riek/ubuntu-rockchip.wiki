@@ -14,6 +14,6 @@ mmcblk2     179:0    0  58.2G  0 disk
 5. Write the downloaded NanoPi R6S image to your eMMC.
 
 ```
-xz -dc ubuntu-22.04.2-preinstalled-desktop-arm64-nanopir6s.img.xz | sudo dd of=/dev/mmcblk0 bs=4k
+xz -dc ubuntu-22.04.2-preinstalled-desktop-arm64-nanopir6s.img.xz | sudo dd of=/dev/mmcblk2 bs=4k
 sync
 ```
