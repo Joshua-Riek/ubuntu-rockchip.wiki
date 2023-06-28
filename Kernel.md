@@ -20,3 +20,10 @@ cd linux-rockchip
 dpkg-buildpackage -a "$(cat debian/arch)" -d -b -nc -uc
 
 ```
+
+## Freeze Kernel Updates
+
+1. Mark the kernel packages to be held.
+```bash
+sudo apt-mark hold linux-image-5.10.160-rockchip linux-headers-5.10.160-rockchip
+```
