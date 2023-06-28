@@ -6,9 +6,9 @@
 3. Check if your eMMC is detected.
 
 ```
-ubuntu@ubuntu-desktop:~$ lsblk /dev/mmcblk0
+ubuntu@ubuntu-desktop:~$ lsblk /dev/mmcblk2
 NAME        MAJ:MIN RM   SIZE RO TYPE MOUNTPOINTS
-mmcblk0     179:0    0  58.2G  0 disk 
+mmcblk2     179:0    0  58.2G  0 disk 
 ```
 
 5. Write the downloaded NanoPi R6S image to your eMMC.
