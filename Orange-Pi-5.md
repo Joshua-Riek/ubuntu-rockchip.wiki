@@ -1,4 +1,4 @@
-![](https://i.imgur.com/m3IVuBf.png)
+![](https://i.imgur.com/89D7Mu6.png)
 
 ## Install the bootloader to the SPI NOR flash
 
@@ -60,5 +60,3 @@ sudo sed -i 's/overlays=/overlays=ap6275p /g' /boot/firmware/ubuntuEnv.txt
 ## Known issues
 
 - The onboard microphone does not work.
-- Sound from the USB-C display port is not working.
-- Using the HDMI and USB-C display port simultaneously can lead to strange and unexpected behavior.
