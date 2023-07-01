@@ -1,4 +1,5 @@
-![](https://wiki.radxa.com/mw/images/thumb/2/25/Start_5b.png/440px-Start_5b.png)
+
+<img src="https://i.imgur.com/Te35gvO.png" alt="drawing" width="400"/>
 
 ## Install the bootloader to the SPI NOR flash
 
