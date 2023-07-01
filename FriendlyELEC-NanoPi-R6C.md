@@ -1,3 +1,4 @@
+<img src="https://i.imgur.com/PlNea12.png" width="400"/>
 
 ## Install Ubuntu onto your eMMC from Linux
 
