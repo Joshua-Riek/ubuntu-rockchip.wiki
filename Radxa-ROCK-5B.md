@@ -1,5 +1,5 @@
 
-<img src="https://i.imgur.com/Te35gvO.png" alt="drawing" width="400"/>
+<img src="https://i.imgur.com/Te35gvO.png" width="400"/>
 
 ## Install the bootloader to the SPI NOR flash
 
