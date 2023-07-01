@@ -1,3 +1,4 @@
+<img src="https://i.imgur.com/2Bb0SAg.png" width="400"/>
 
 ## Install the bootloader to the SPI NOR flash
 
