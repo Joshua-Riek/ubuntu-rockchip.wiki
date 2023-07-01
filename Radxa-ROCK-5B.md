@@ -15,7 +15,7 @@ sync
 
 1. Insert an NVMe SSD.
 2. Boot from an SD Card.
-3. Download the latest Rock 5B image from GitHub.
+3. Download the latest ROCK 5B image from GitHub.
 4. Check if your NVMe SSD is detected.
 
 ```
@@ -24,7 +24,7 @@ NAME        MAJ:MIN RM   SIZE RO TYPE MOUNTPOINTS
 nvme0n1     259:0    0 119.2G  0 disk 
 ```
 
-5. Write the downloaded Rock 5B image to your NVMe drive. The above example shows my NVMe as `/dev/nvme0n1`.
+5. Write the downloaded ROCK 5B image to your NVMe drive. The above example shows my NVMe as `/dev/nvme0n1`.
 
 ```
 xz -dc ubuntu-22.04.2-preinstalled-desktop-arm64-rock5b.img.xz | sudo dd of=/dev/nvme0n1 bs=4k
@@ -35,7 +35,7 @@ sync
 
 1. Insert an eMMC module.
 2. Boot from an SD Card.
-3. Download the latest Rock 5B image from GitHub.
+3. Download the latest ROCK 5B image from GitHub.
 4. Check if your eMMC is detected.
 
 ```
@@ -44,7 +44,7 @@ NAME        MAJ:MIN RM   SIZE RO TYPE MOUNTPOINTS
 mmcblk0     179:0    0  58.2G  0 disk 
 ```
 
-5. Write the downloaded Rock 5B image to your eMMC.
+5. Write the downloaded ROCK 5B image to your eMMC.
 
 ```
 xz -dc ubuntu-22.04.2-preinstalled-desktop-arm64-rock5b.img.xz | sudo dd of=/dev/mmcblk0 bs=4k
