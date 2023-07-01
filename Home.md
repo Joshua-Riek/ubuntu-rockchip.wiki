@@ -6,9 +6,9 @@
 
 ## Supported Boards
 * [Indiedroid Nova](https://github.com/Joshua-Riek/ubuntu-rockchip/wiki/Indiedroid-Nova)
-* [NanoPC T6](https://github.com/Joshua-Riek/ubuntu-rockchip/wiki/NanoPC-T6)
-* [NanoPi R6C](https://github.com/Joshua-Riek/ubuntu-rockchip/wiki/NanoPi-R6C)
-* [NanoPi R6S](https://github.com/Joshua-Riek/ubuntu-rockchip/wiki/NanoPi-R6S)
+* [FriendlyELEC NanoPC T6](https://github.com/Joshua-Riek/ubuntu-rockchip/wiki/FriendlyELEC-NanoPC-T6)
+* [FriendlyELEC NanoPi R6C](https://github.com/Joshua-Riek/ubuntu-rockchip/wiki/FriendlyELEC-NanoPi-R6C)
+* [FriendlyELEC NanoPi R6S](https://github.com/Joshua-Riek/ubuntu-rockchip/wiki/FriendlyELEC-NanoPi-R6S)
 * [Orange Pi 5](https://github.com/Joshua-Riek/ubuntu-rockchip/wiki/Orange-Pi-5)
 * [Orange Pi 5 Plus](https://github.com/Joshua-Riek/ubuntu-rockchip/wiki/Orange-Pi-5-Plus)
 * [Orange Pi 5B](https://github.com/Joshua-Riek/ubuntu-rockchip/wiki/Orange-Pi-5B)
