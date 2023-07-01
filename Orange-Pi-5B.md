@@ -1,3 +1,5 @@
+![](https://i.imgur.com/qVMTf38.png)
+
 ## Install Ubuntu onto your eMMC from Linux
 
 1. Boot from an SD Card.
