@@ -13,5 +13,5 @@ To checkout the source and build:
 ```
 git clone https://github.com/Joshua-Riek/ubuntu-rockchip.git
 cd ubuntu-rockchip
-sudo ./build.sh --board=orangepi5
+sudo ./build.sh --board=orangepi-5
 ```
