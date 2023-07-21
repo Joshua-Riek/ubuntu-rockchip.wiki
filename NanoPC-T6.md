@@ -8,7 +8,7 @@ Booting directly from an NVMe requires flashing U-Boot to the SPI.
 2. Write the bootloader to the SPI NOR flash.
 
 ```
-sudo dd if=/lib/u-boot-nanopi-rk3588/rkspi_loader.img of=/dev/mtdblock0 conv=notrunc
+sudo dd if=/lib/u-boot-friendlyelec-rk3588/rkspi_loader.img of=/dev/mtdblock0 conv=notrunc
 sync
 ```
 
