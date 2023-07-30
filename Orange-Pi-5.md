@@ -14,7 +14,7 @@ sync
 
 ## Install the SATA bootloader to the SPI NOR flash
 
-Booting directly from a SATA SSD requires flashing a diffrent U-Boot version to the SPI.
+Booting directly from a SATA SSD requires flashing a different U-Boot version to the SPI.
 
 1. Boot from an SD Card.
 2. Write the bootloader to the SPI NOR flash.
@@ -46,7 +46,7 @@ nvme0n1     259:0    0 119.2G  0 disk
 5. Write the downloaded Orange Pi 5 image to your NVMe drive.
 
 ```
-xz -dc ubuntu-22.04.2-preinstalled-desktop-arm64-orangepi5.img.xz | sudo dd of=/dev/nvme0n1 bs=4k
+xz -dc ubuntu-22.04.2-preinstalled-desktop-arm64-orangepi-5.img.xz | sudo dd of=/dev/nvme0n1 bs=4k
 sync
 ```
 ## PCIe WiFi 6.0 module (AP6275P)
