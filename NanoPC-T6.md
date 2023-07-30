@@ -39,7 +39,7 @@ sync
 3. Check if your eMMC is detected.
 
 ```
-ubuntu@ubuntu-desktop:~$ lsblk /dev/mmcblk2
+ubuntu@ubuntu-desktop:~$ lsblk /dev/mmcblk0
 NAME        MAJ:MIN RM   SIZE RO TYPE MOUNTPOINTS
 mmcblk2     179:0    0  58.2G  0 disk 
 ```
