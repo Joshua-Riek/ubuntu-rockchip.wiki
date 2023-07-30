@@ -29,7 +29,7 @@ nvme0n1     259:0    0 119.2G  0 disk
 5. Write the downloaded ROCK 5B image to your NVMe drive. The above example shows my NVMe as `/dev/nvme0n1`.
 
 ```
-xz -dc ubuntu-22.04.2-preinstalled-desktop-arm64-rock5b.img.xz | sudo dd of=/dev/nvme0n1 bs=4k
+xz -dc ubuntu-22.04.2-preinstalled-desktop-arm64-rock-5b.img.xz | sudo dd of=/dev/nvme0n1 bs=4k
 sync
 ```
 
@@ -49,6 +49,6 @@ mmcblk0     179:0    0  58.2G  0 disk
 5. Write the downloaded ROCK 5B image to your eMMC.
 
 ```
-xz -dc ubuntu-22.04.2-preinstalled-desktop-arm64-rock5b.img.xz | sudo dd of=/dev/mmcblk0 bs=4k
+xz -dc ubuntu-22.04.2-preinstalled-desktop-arm64-rock-5b.img.xz | sudo dd of=/dev/mmcblk0 bs=4k
 sync
 ```
