@@ -28,7 +28,7 @@ nvme0n1     259:0    0 119.2G  0 disk
 5. Write the downloaded NanoPC T6 image to your NVMe drive. The above example shows my NVMe as `/dev/nvme0n1`.
 
 ```
-xz -dc ubuntu-22.04.2-preinstalled-desktop-arm64-nanopc-t6.img.xz | sudo dd of=/dev/nvme0n1 bs=4k
+xz -dc ubuntu-22.04.3-preinstalled-desktop-arm64-nanopc-t6.img.xz | sudo dd of=/dev/nvme0n1 bs=4k
 sync
 ```
 
@@ -47,6 +47,6 @@ mmcblk2     179:0    0  58.2G  0 disk
 5. Write the downloaded NanoPC T6 image to your eMMC.
 
 ```
-xz -dc ubuntu-22.04.2-preinstalled-desktop-arm64-nanopc-t6.img.xz | sudo dd of=/dev/mmcblk0 bs=4k
+xz -dc ubuntu-22.04.3-preinstalled-desktop-arm64-nanopc-t6.img.xz | sudo dd of=/dev/mmcblk0 bs=4k
 sync
 ```
