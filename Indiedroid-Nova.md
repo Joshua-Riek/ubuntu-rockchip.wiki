@@ -19,7 +19,3 @@ mmcblk0     179:0    0  58.2G  0 disk
 xz -dc ubuntu-22.04.2-preinstalled-desktop-arm64-indiedroid-nova.img.xz | sudo dd of=/dev/mmcblk0 bs=4k
 sync
 ```
-
-## Known Issues
-- The USB-C display port does not work
- 
