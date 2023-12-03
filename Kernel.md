@@ -13,13 +13,13 @@ python-is-python3 fdisk bc
 
 1. Clone the Linux Kernel repository.
 ```bash
-git clone -b linux-5.10-gen-rkr5.1 https://github.com/Joshua-Riek/linux-rockchip.git
+git clone -b linux-5.10-gen-rkr6 https://github.com/Joshua-Riek/linux-rockchip.git
 ```
 2. Build as a deb package.
 ```bash
 cd linux-rockchip
-dpkg-buildpackage -a "$(cat debian/arch)" -d -b -nc -uc
-
+make CROSS_COMPILE=aarch64-linux-gnu- ARCH=arm64 rockchip_linux_defconfig
+make KBUILD_IMAGE="arch/arm64/boot/Image" CROSS_COMPILE=aarch64-linux-gnu- ARCH=arm64 -j "$(nproc)" bindeb-pkg
 ```
 
 ## Freeze Kernel Updates
