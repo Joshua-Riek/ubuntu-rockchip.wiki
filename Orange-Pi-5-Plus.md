@@ -8,7 +8,7 @@ Booting directly from a USB or NVMe requires flashing U-Boot to the SPI.
 2. Write the bootloader to the SPI NOR flash.
 
 ```
-sudo dd if=/lib/u-boot-orangepi-rk3588/rkspi_loader.img of=/dev/mtdblock0 conv=notrunc
+sudo dd if=/usr/lib/u-boot/rkspi_loader.img of=/dev/mtdblock0 conv=notrunc
 sync
 ```
 
