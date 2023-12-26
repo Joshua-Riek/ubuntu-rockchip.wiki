@@ -8,8 +8,7 @@ Booting directly from a USB or NVMe requires flashing U-Boot to the SPI.
 2. Write the bootloader to the SPI NOR flash.
 
 ```
-sudo dd if=/usr/lib/u-boot/rkspi_loader.img of=/dev/mtdblock0 conv=notrunc
-sync
+sudo u-boot-install-mtd /dev/mtdblock0
 ```
 
 ## Install Ubuntu onto your NVMe from Linux
