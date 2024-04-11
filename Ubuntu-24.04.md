@@ -1,20 +1,14 @@
 # Changing the Linux boot parameters
 
-If your application or configuration requires specific arguments, you can simply modify the file `/etc/kernel/cmdline` and use the u-boot-update utility to update the `/boot/extlinux/extlinux.conf` file. 
+If your application or configuration requires specific arguments, you can simply modify the file `/etc/kernel/cmdline` and use the u-boot-update utility to update the extlinux configuration file. 
 ```
+ubuntu@ubuntu:~$ sudo nano /etc/kernel/cmdline
 ```
 
- 1. Open the kernel file for u-boot-update.
- ```
- sudo nano /etc/kernel/cmdline
- ```
-2. Run the u-boot-update command to update /boot/extlinux/extlinux.conf.
-
-### Completing the Update
 After updating the Linux kernel boot arguments, run the u-boot-update utility to update the bootargs passed the Linux kernel on the next reboot. 
 
 ```
-ubuntu@kria:~$ sudo u-boot-update
+ubuntu@ubuntu:~$ sudo u-boot-update
 ```
 
 ## Modify Device Tree Overlays
