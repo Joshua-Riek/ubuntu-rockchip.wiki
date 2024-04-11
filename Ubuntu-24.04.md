@@ -38,4 +38,11 @@ Booting directly from a USB or NVMe requires flashing U-Boot to the SPI, simply 
 ubuntu@ubuntu:~$ sudo u-boot-install-mtd
 ```
 
+## Install U-Boot to an SD Card or eMMC
+Installing the latest bootloader version to your SD Card or eMMC can be done with the below command:
+```bash
+ubuntu@ubuntu:~$ sudo u-boot-install /dev/mmcblkX
+```
+> The SD Card is /dev/mmcblk1 while the eMMC is /dev/mmcblk0. 
+
 
