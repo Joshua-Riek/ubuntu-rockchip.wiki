@@ -31,3 +31,11 @@ After updating the device tree overlay variable, run the u-boot-update utility t
 ubuntu@ubuntu:~$ sudo u-boot-update
 ```
 
+## Install U-Boot to the SPI Flash
+
+Booting directly from a USB or NVMe requires flashing U-Boot to the SPI, simply enter the below command:
+```bash
+ubuntu@ubuntu:~$ sudo u-boot-install-mtd
+```
+
+
