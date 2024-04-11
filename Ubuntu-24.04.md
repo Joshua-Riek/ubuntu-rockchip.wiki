@@ -4,8 +4,10 @@ If your application or configuration requires specific arguments, you can simply
 ```bash
 ubuntu@ubuntu:~$ sudo nano /etc/kernel/cmdline
 ```
-
 After updating the Linux kernel boot arguments, run the u-boot-update utility to update the bootargs passed the Linux kernel on the next reboot. 
+```bash
+ubuntu@ubuntu:~$ sudo u-boot-update
+```
 
 ## Changing the Device Tree
 
@@ -18,9 +20,6 @@ After updating the device tree variable, run the u-boot-update utility to update
 ubuntu@ubuntu:~$ sudo u-boot-update
 ```
 
-```bash
-ubuntu@ubuntu:~$ sudo u-boot-update
-```
 # Using a Device Tree Overlay
 
 If you need to load a device tree overlay, you can use the u-boot-update utility and open the file `/etc/default/flash-kernel`. Modify the variable `U_BOOT_FDT_OVERLAYS` with a device tree overlay as shown in the example below:
