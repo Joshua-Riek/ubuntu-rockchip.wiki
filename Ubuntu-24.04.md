@@ -20,7 +20,7 @@ After updating the device tree variable, run the u-boot-update utility to update
 ubuntu@ubuntu:~$ sudo u-boot-update
 ```
 
-# Using a Device Tree Overlay
+## Using a Device Tree Overlay
 
 If you need to load a device tree overlay, you can use the u-boot-update utility and open the file `/etc/default/flash-kernel`. Modify the variable `U_BOOT_FDT_OVERLAYS` with a device tree overlay as shown in the example below:
 ```bash
