@@ -13,7 +13,7 @@ ubuntu@ubuntu:~$ sudo u-boot-update
 
 If you need to load a different device tree, you can use the u-boot-update utility and open the file `/etc/default/u-boot`. Modify the variable `U_BOOT_FDT` with a device tree as shown in the example below:
 ```bash
-U_BOOT_FDT="device-tree/rockchip/overlay/rk3588s-orangepi-5.dtb"
+U_BOOT_FDT="device-tree/rockchip/rk3588s-orangepi-5.dtb"
 ```
 After updating the device tree variable, run the u-boot-update utility to update the device tree to be loaded on the next reboot. 
 ```bash
