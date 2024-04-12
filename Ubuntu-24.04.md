@@ -22,7 +22,7 @@ ubuntu@ubuntu:~$ sudo u-boot-update
 
 ## Using a Device Tree Overlay
 
-If you need to load a device tree overlay, you can use the u-boot-update utility and open the file `/etc/default/flash-kernel`. Modify the variable `U_BOOT_FDT_OVERLAYS` with a device tree overlay as shown in the example below:
+If you need to load a device tree overlay, you can use the u-boot-update utility and open the file `/etc/default/u-boot`. Modify the variable `U_BOOT_FDT_OVERLAYS` with a device tree overlay as shown in the example below:
 ```bash
 U_BOOT_FDT_OVERLAYS="device-tree/rockchip/overlay/rk3588-i2c0-m1.dtbo"
 ```
