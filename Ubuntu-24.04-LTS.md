@@ -1,6 +1,3 @@
-# Introduction
-These release notes for Ubuntu 24.04 LTS (Noble Numbat) provide an overview of the release and document the known issues.
-
 ## Changing the Linux Boot Parameters
 
 If your application or configuration requires specific arguments, you can simply modify the file `/etc/kernel/cmdline` and use the u-boot-update utility to update the extlinux configuration file. 
