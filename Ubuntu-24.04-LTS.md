@@ -45,10 +45,17 @@ ubuntu@ubuntu:~$ sudo u-boot-install /dev/mmcblkX
 ```
 > The SD Card is /dev/mmcblk1 while the eMMC is /dev/mmcblk0. 
 
-## Install Ubuntu onto another drive from Linux
+## Install Ubuntu onto an NVMe from Linux
 
-The `ubuntu-rockchip-install` command can copy your currently running system onto an NVMe, eMMC, or USB drive.
+The `ubuntu-rockchip-install` command can copy your currently running system onto an NVMe.
 ```bash
 ubuntu@ubuntu:~$ sudo ubuntu-rockchip-install /dev/nvme0n1
+```
+
+## Install Ubuntu onto an eMMC from Linux
+
+The `ubuntu-rockchip-install` command can copy your currently running system onto an eMMC.
+```bash
+ubuntu@ubuntu:~$ sudo ubuntu-rockchip-install /dev/mmcblk0
 ```
 
