@@ -51,6 +51,7 @@ The `ubuntu-rockchip-install` command can copy your currently running system ont
 ```bash
 ubuntu@ubuntu:~$ sudo ubuntu-rockchip-install /dev/nvme0n1
 ```
+> If applicable, install U-Boot to the SPI Flash with `u-boot-install-mtd`.
 
 ## Install Ubuntu onto an eMMC from Linux
 
