@@ -64,7 +64,7 @@ ubuntu@ubuntu:~$ sudo ubuntu-rockchip-install /dev/mmcblk0
 
 Important packages used in the Ubuntu Rockchip ecosystem, all which are available on GitHub and packaged on [Launchpad](https://launchpad.net/~jjriek/+archive/ubuntu/rockchip).
 
-## Kernel Package
+### Kernel Package
 
 Kernel source code.
 
@@ -72,19 +72,19 @@ Kernel source code.
 - Branch: `jammy`
 - Rockchip SDK release: `linux-5.10-gen-rkr6`
 
-## Kernel Meta Package
+### Kernel Meta Package
 
 Meta Linux packages for automated kernel upgrades.
 - Repository: https://github.com/Joshua-Riek/linux-meta-rockchip
 - Branch: `jammy`
 
-## Ubuntu Rockchip Settings Package
+### Ubuntu Rockchip Settings Package
 
 This package contains some default system level settings and hacks that are specific to Ubuntu Rockchip.
 - Repository: https://github.com/Joshua-Riek/ubuntu-rockchip-settings
 - Branch: `jammy`
 
-## Ubuntu Rockchip Meta Package
+### Ubuntu Rockchip Meta Package
 
 This package depends on all of the packages in the Ubuntu Server or Desktop system for Ubuntu Rockchip.
 - Repository: https://github.com/Joshua-Riek/ubuntu-rockchip-meta
