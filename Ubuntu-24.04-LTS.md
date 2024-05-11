@@ -62,9 +62,11 @@ ubuntu@ubuntu:~$ sudo ubuntu-rockchip-install /dev/mmcblk0
 
 # Source Code
 
+Important packages used in the Ubuntu Rockchip ecosystem, all which are available on GitHub and packaged on [Launchpad](https://launchpad.net/~jjriek/+archive/ubuntu/rockchip).
+
 ## Kernel Package
 
-The kernel is packaged on [Launchpad](https://launchpad.net/~jjriek/+archive/ubuntu/rockchip) so users can get kernel updates when changes occur. 
+Kernel source code.
 
 - Repository: https://github.com/Joshua-Riek/linux-rockchip
 - Branch: `noble`
@@ -72,7 +74,7 @@ The kernel is packaged on [Launchpad](https://launchpad.net/~jjriek/+archive/ubu
 
 ## Kernel Meta Package
 
-Meta linux packages are available on [Launchpad](https://launchpad.net/~jjriek/+archive/ubuntu/rockchip) to provide automated kernel upgrades.
+Meta Linux packages for automated kernel upgrades.
 - Repository: https://github.com/Joshua-Riek/linux-meta-rockchip
 - Branch: `noble`
 
