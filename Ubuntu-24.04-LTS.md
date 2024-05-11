@@ -60,3 +60,10 @@ The `ubuntu-rockchip-install` command can copy your currently running system ont
 ubuntu@ubuntu:~$ sudo ubuntu-rockchip-install /dev/mmcblk0
 ```
 
+## Kernel Source
+
+The kernel is packaged on [Launchpad](https://launchpad.net/~jjriek/+archive/ubuntu/rockchip) so users can get kernel updates when changes occur. 
+
+- Repository: https://github.com/Joshua-Riek/linux-rockchip
+- Branch: `noble`
+- Rockchip SDK release: `linux-6.1-stan-rkr1`
