@@ -1,6 +1,5 @@
-## General Information
-* [Building](https://github.com/Joshua-Riek/ubuntu-rockchip/wiki/Building)
-* [Kernel](https://github.com/Joshua-Riek/ubuntu-rockchip/wiki/Kernel)
-* [Kernel Command Line](https://github.com/Joshua-Riek/ubuntu-rockchip/wiki/Kernel-Command-Line)
-* [Device Tree Overlays](https://github.com/Joshua-Riek/ubuntu-rockchip/wiki/Device-Tree-Overlays)
+Get Started with Ubuntu on Rockchip
 
+## Documentation
+- [Ubuntu 22.04 LTS](https://github.com/Joshua-Riek/ubuntu-rockchip/wiki/Ubuntu-22.04-LTS)
+- [Ubuntu 24.04 LTS](https://github.com/Joshua-Riek/ubuntu-rockchip/wiki/Ubuntu-24.04-LTS)
