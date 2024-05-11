@@ -1,19 +1,3 @@
-## Kernel Source
-
-The kernel is packaged on [Launchpad](https://launchpad.net/~jjriek/+archive/ubuntu/rockchip) so users can get kernel updates when changes occur. 
-
-- Repository: https://github.com/Joshua-Riek/linux-rockchip
-- Branch: `noble`
-- Rockchip SDK release: `linux-6.1-stan-rkr1`
-
-## Kernel Meta Package
-
-Meta linux packages are available on [Launchpad](https://launchpad.net/~jjriek/+archive/ubuntu/rockchip) to provide automated kernel upgrades.
-
-- Repository: https://github.com/Joshua-Riek/linux-meta-rockchip
-- Branch: `noble`
-
----
 ## Changing the Linux Boot Parameters
 
 If your application or configuration requires specific arguments, you can simply modify the file `/etc/kernel/cmdline` and use the u-boot-update utility to update the extlinux configuration file. 
@@ -75,3 +59,26 @@ The `ubuntu-rockchip-install` command can copy your currently running system ont
 ```bash
 ubuntu@ubuntu:~$ sudo ubuntu-rockchip-install /dev/mmcblk0
 ```
+
+## Source Code
+
+### Kernel Source
+
+The kernel is packaged on [Launchpad](https://launchpad.net/~jjriek/+archive/ubuntu/rockchip) so users can get kernel updates when changes occur. 
+
+- Repository: https://github.com/Joshua-Riek/linux-rockchip
+- Branch: `noble`
+- Rockchip SDK release: `linux-6.1-stan-rkr1`
+
+### Kernel Meta Package
+
+Meta linux packages are available on [Launchpad](https://launchpad.net/~jjriek/+archive/ubuntu/rockchip) to provide automated kernel upgrades.
+
+- Repository: https://github.com/Joshua-Riek/linux-meta-rockchip
+- Branch: `noble`
+
+### Ubuntu Rockchip Settings Package
+This package contains some default system level settings and hacks that are specific to the Rockchip platform.
+
+- Repository: https://github.com/Joshua-Riek/ubuntu-rockchip-settings
+- Branch: `noble`
