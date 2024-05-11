@@ -60,9 +60,9 @@ The `ubuntu-rockchip-install` command can copy your currently running system ont
 ubuntu@ubuntu:~$ sudo ubuntu-rockchip-install /dev/mmcblk0
 ```
 
-## Source Code
+# Source Code
 
-### Kernel Source
+## Kernel Package
 
 The kernel is packaged on [Launchpad](https://launchpad.net/~jjriek/+archive/ubuntu/rockchip) so users can get kernel updates when changes occur. 
 
@@ -70,14 +70,14 @@ The kernel is packaged on [Launchpad](https://launchpad.net/~jjriek/+archive/ubu
 - Branch: `noble`
 - Rockchip SDK release: `linux-6.1-stan-rkr1`
 
-### Kernel Meta Package
+## Kernel Meta Package
 
 Meta linux packages are available on [Launchpad](https://launchpad.net/~jjriek/+archive/ubuntu/rockchip) to provide automated kernel upgrades.
 
 - Repository: https://github.com/Joshua-Riek/linux-meta-rockchip
 - Branch: `noble`
 
-### Ubuntu Rockchip Settings Package
+## Ubuntu Rockchip Settings Package
 This package contains some default system level settings and hacks that are specific to the Rockchip platform.
 
 - Repository: https://github.com/Joshua-Riek/ubuntu-rockchip-settings
