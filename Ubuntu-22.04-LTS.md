@@ -1,3 +1,7 @@
+# System Customization
+
+How to make general system modifications. 
+
 ### Changing the Linux Boot Parameters
 
 If your application or configuration requires specific arguments, you can simply modify the file `/etc/kernel/cmdline` and use the u-boot-update utility to update the extlinux configuration file. 
