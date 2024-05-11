@@ -73,12 +73,17 @@ The kernel is packaged on [Launchpad](https://launchpad.net/~jjriek/+archive/ubu
 ## Kernel Meta Package
 
 Meta linux packages are available on [Launchpad](https://launchpad.net/~jjriek/+archive/ubuntu/rockchip) to provide automated kernel upgrades.
-
 - Repository: https://github.com/Joshua-Riek/linux-meta-rockchip
 - Branch: `noble`
 
 ## Ubuntu Rockchip Settings Package
-This package contains some default system level settings and hacks that are specific to the Rockchip platform.
 
+This package contains some default system level settings and hacks that are specific to Ubuntu Rockchip.
 - Repository: https://github.com/Joshua-Riek/ubuntu-rockchip-settings
+- Branch: `noble`
+
+## Ubuntu Rockchip Meta Package
+
+This package depends on all of the packages in the Ubuntu Server or Desktop system for Ubuntu Rockchip.
+- Repository: https://github.com/Joshua-Riek/ubuntu-rockchip-meta
 - Branch: `noble`
