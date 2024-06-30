@@ -74,7 +74,7 @@ Kernel source code.
 
 - Repository: https://github.com/Joshua-Riek/linux-rockchip
 - Branch: `noble`
-- Rockchip SDK release: `linux-6.1-stan-rkr1`
+- Rockchip SDK release: `linux-6.1-stan-rkr3`
 
 ## Kernel Meta Package
 
