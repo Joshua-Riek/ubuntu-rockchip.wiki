@@ -81,7 +81,7 @@ Kernel source code.
 
 - Repository: https://github.com/Joshua-Riek/linux-rockchip
 - Branch: `jammy`
-- Rockchip SDK release: `linux-5.10-gen-rkr6`
+- Rockchip SDK release: `linux-5.10-gen-rkr8`
 
 ## Kernel Meta Package
 
