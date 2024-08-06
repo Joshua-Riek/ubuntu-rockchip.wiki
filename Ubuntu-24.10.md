@@ -1,3 +1,10 @@
+# Introduction
+
+Ubuntu 24.10 (Oracular Oriole) showcases mainline Linux support for RK3588 devices.
+
+> Full HDMI support has not been merged into the mainline Linux kernel, so expect it not to work. If it does work, it will have limited support and functionality.
+
+  
 # System Customization
 
 How to make general system modifications. 
