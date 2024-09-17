@@ -35,7 +35,7 @@ ubuntu@ubuntu:~$ sudo u-boot-update
 
 If you need to load a device tree overlay, you can use the u-boot-update utility and open the file `/etc/default/u-boot`. Modify the variable `U_BOOT_FDT_OVERLAYS` with a device tree overlay as shown in the example below:
 ```bash
-U_BOOT_FDT_OVERLAYS="device-tree/rockchip/overlay/rk3588-i2c0-m1.dtbo"
+U_BOOT_FDT_OVERLAYS="device-tree/rockchip/rk3588-rock-5b-pcie-srns.dtbo"
 ```
 After updating the device tree overlay variable, run the u-boot-update utility to update the overlay to be loaded on the next reboot. 
 ```bash
