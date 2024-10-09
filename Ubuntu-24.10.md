@@ -88,7 +88,7 @@ Kernel source code.
 
 - Repository: https://github.com/Joshua-Riek/linux-rockchip
 - Branch: `oracular`
-- Kernel version: `6.11-rc1`
+- Kernel version: `6.11`
 
 ## Kernel Meta Package
 
