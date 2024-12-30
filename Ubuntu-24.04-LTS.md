@@ -73,7 +73,7 @@ ubuntu@ubuntu:~$ sudo ubuntu-rockchip-install /dev/mmcblk0
 
 # Source Code
 
-Important packages used in the Ubuntu Rockchip ecosystem, all which are available on GitHub and packaged on [Launchpad](https://launchpad.net/~jjriek/+archive/ubuntu/rockchip).
+Important packages used in the Ubuntu Rockchip ecosystem, all which are available on GitHub and packaged on [Launchpad](https://launchpad.net/~jjriek/+archive/ubuntu/rockchip?field.series_filter=noble).
 
 ## Kernel Package
 
