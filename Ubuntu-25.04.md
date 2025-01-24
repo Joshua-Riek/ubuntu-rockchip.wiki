@@ -93,6 +93,12 @@ Meta Linux packages for automated kernel upgrades.
 - Repository: https://github.com/Joshua-Riek/linux-meta-rockchip
 - Branch: `plucky`
 
+## U-Boot Package
+
+U-Boot source code.
+- Repository: https://github.com/Joshua-Riek/u-boot-rockchip
+- Branch: `plucky`
+
 ## Ubuntu Rockchip Settings Package
 
 This package contains some default system level settings and hacks that are specific to Ubuntu Rockchip.
